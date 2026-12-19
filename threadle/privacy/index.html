@@ -132,7 +132,7 @@
 
   <section>
     <h2 id="on-device"><span class="num">2.</span>Information stored by the game on your device (not collected by us)</h2>
-    <p>Threadle keeps one save file in the app’s private storage on your device. It contains:</p>
+    <p>Threadle keeps its data in the app’s private storage on your device: a save file and a record of your privacy-policy acceptance. Together they contain:</p>
     <table>
       <thead><tr><th scope="col">Data</th><th scope="col">Purpose</th></tr></thead>
       <tbody>
@@ -141,15 +141,16 @@
         <tr><td data-label="Data">A short history of recent results: time, hints, restarts, puzzle difficulty</td><td data-label="Purpose">Chooses puzzle difficulty that suits you (adaptive difficulty, calculated on your device)</td></tr>
         <tr><td data-label="Data">A pending-reward marker</td><td data-label="Purpose">Makes sure a hint you earned by watching an ad is not lost if the app closes</td></tr>
         <tr><td data-label="Data">Settings: sound, music, vibration</td><td data-label="Purpose">Remembers your preferences</td></tr>
+        <tr><td data-label="Data">Your acceptance of this privacy policy: the policy version, the date and time you accepted it, and the policy’s web address</td><td data-label="Purpose">Records that you accepted this policy, so you are asked again only if it changes. It is kept apart from your progress, so Reset progress does not remove it</td></tr>
       </tbody>
     </table>
-    <p>This file <strong>never leaves your device</strong>: the game has no server and no cloud saves, and the app is excluded from Android device backups. It is deleted when you uninstall the game. You can also reset it in the game: <strong>Settings → Reset progress</strong>.</p>
+    <p>This data <strong>never leaves your device</strong>: the game has no server and no cloud saves, and the app is excluded from Android device backups. It is deleted when you uninstall the game. You can also reset it in the game: <strong>Settings → Reset progress</strong>.</p>
   </section>
 
   <section>
     <h2 id="google"><span class="num">3.</span>Information collected by Google’s advertising and consent services</h2>
     <p>The game shows only one kind of ad, a <strong>rewarded video</strong> that plays only when you tap <strong>Watch Ad</strong> to get a hint. To load ads, measure them, prevent fraud and handle your privacy choices, the game includes the <strong>Google Mobile Ads SDK</strong> and <strong>Google’s User Messaging Platform (UMP) SDK</strong>. These SDKs are provided by Google, and Google processes the data they collect under its own policies.</p>
-    <p class="callout">When the game starts, the UMP SDK checks with Google whether consent is needed where you are. Once ads are allowed, the Mobile Ads SDK starts and <strong>loads an ad in the background</strong>, so that one is ready if you ask for it. So some of the information below may be collected while the game is running, <strong>even if you never watch an ad</strong>.</p>
+    <p class="callout">Once you have accepted this privacy policy in the game, the UMP SDK checks with Google, each time the game starts, whether consent is needed where you are. Once ads are allowed, the Mobile Ads SDK starts and <strong>loads an ad in the background</strong>, so that one is ready if you ask for it. So some of the information below may be collected while the game is running, <strong>even if you never watch an ad</strong>.</p>
     <p>Depending on your consent choices and where you live, these SDKs may collect:</p>
     <table>
       <thead><tr><th scope="col">Data type</th><th scope="col">Examples</th><th scope="col">Purposes (according to Google)</th></tr></thead>
@@ -163,7 +164,7 @@
     </table>
     <ul>
       <li><strong>Ad personalisation:</strong> you can reset or delete your advertising ID, or opt out of ads personalisation, in Android settings (Settings → Privacy → Ads, or Settings → Google → Ads, depending on your device).</li>
-      <li><strong>Consent:</strong> where the law requires it, for example in the European Economic Area, the UK and Switzerland, the game shows Google’s consent form before any ad is requested. Your choices decide whether ads can be personalised. You can change them later with <strong>Privacy options</strong> in the game’s Settings or Pause menu, which appears where applicable.</li>
+      <li><strong>Consent:</strong> where the law requires it, for example in the European Economic Area, the UK and Switzerland, the game shows Google’s consent form before any ad is requested. Your choices decide whether ads can be personalised. You can change them later with <strong>Privacy options</strong> in the game’s Settings or Pause menu, which appears where applicable. Accepting this privacy policy in the game is separate from this consent: it does not by itself allow personalised ads.</li>
       <li><strong>Further information:</strong> see Google’s <a href="https://policies.google.com/technologies/partner-sites">How Google uses information from sites or apps that use our services</a> and <a href="https://policies.google.com/privacy">Google Privacy Policy</a>.</li>
     </ul>
     <p>We, the developer, see only <strong>aggregated, non-personal reports</strong> from AdMob, such as the number of ads shown and earnings. We cannot identify you from them.</p>
@@ -191,7 +192,7 @@
     <h2 id="sharing"><span class="num">6.</span>Sharing and retention</h2>
     <ul>
       <li><strong>Sharing:</strong> data collected by the ads SDK is sent to Google and, if you consent, to the advertising partners listed in the consent form. We do not share any other data.</li>
-      <li><strong>Retention on your device:</strong> until you reset progress or uninstall the game.</li>
+      <li><strong>Retention on your device:</strong> your progress until you reset it or uninstall the game; your privacy-policy acceptance until you uninstall the game.</li>
       <li><strong>Retention by Google:</strong> under Google’s own <a href="https://policies.google.com/technologies/retention">retention policies</a>.</li>
       <li><strong>Security:</strong> the Google SDKs send data over encrypted connections (HTTPS/TLS).</li>
     </ul>
