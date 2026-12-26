@@ -95,14 +95,14 @@
     <h1>Privacy Policy</h1>
     <p class="app">DashTrace — number-path puzzle game for Android</p>
     <div class="meta">
-      <p><strong>Effective date</strong> 19 December 2026</p>
+      <p><strong>Effective date</strong> 26 December 2026</p>
       <p><strong>Developer</strong> Darshan Raval (“we”, “us”)</p>
       <p><strong>Contact</strong> <a href="mailto:darshan.develops@gmail.com">darshan.develops@gmail.com</a></p>
-      <p><strong>Address</strong> Plot number 5, Sai Darshan Society, Maghiya, Dholka, Dist. Ahmedabad, Gujarat 382225, India</p>
     </div>
   </header>
 
-  <p>This policy explains what information is handled when you play <strong>DashTrace</strong> (Android package <code>com.threadle.numberpaths</code>). It separates what the <strong>game itself</strong> stores on your device from what <strong>Google’s advertising and consent services</strong> inside the game collect.</p>
+  <p>This policy explains what information is handled when you play <strong>DashTrace</strong> (Android package <code>com.threadle.numberpaths</code>).</p>
+  <p class="callout">The game shows ads from Google. <a href="https://business.safety.google/privacy/"><strong>See how Google uses personal data</strong></a> (Business Data Responsibility).</p>
 
   <nav class="toc" aria-label="Contents">
     <p>Contents</p>
@@ -111,11 +111,13 @@
       <li><a href="#on-device">Data stored on your device</a></li>
       <li><a href="#levels">Level downloads</a></li>
       <li><a href="#google">Google’s ad and consent services</a></li>
-      <li><a href="#not">What we do not do</a></li>
-      <li><a href="#legal">Legal bases</a></li>
-      <li><a href="#sharing">Sharing and retention</a></li>
-      <li><a href="#rights">Your rights and choices</a></li>
-      <li><a href="#children">Children</a></li>
+      <li><a href="#choices">Consent and privacy choices</a></li>
+      <li><a href="#receive">What we receive</a></li>
+      <li><a href="#sharing">Who receives data</a></li>
+      <li><a href="#legal">Legal bases and transfers</a></li>
+      <li><a href="#retention">Retention, deletion and security</a></li>
+      <li><a href="#rights">Your rights</a></li>
+      <li><a href="#children">Children and age</a></li>
       <li><a href="#changes">Changes</a></li>
       <li><a href="#contact">Contact</a></li>
     </ol>
@@ -124,127 +126,162 @@
   <section>
     <h2 id="summary"><span class="num">1.</span>Summary</h2>
     <ul>
-      <li>DashTrace has <strong>no accounts</strong>, no sign-in and no social features. We do not ask for your name, email, contacts, photos or precise location.</li>
-      <li>Your <strong>game progress stays on your device</strong>. We never receive it.</li>
-      <li>DashTrace <strong>needs an internet connection</strong>: its levels are downloaded from our level service, hosted on <strong>Google Firebase Hosting</strong>. Downloading them reveals your IP address to Google, as described in <a href="#levels">section 3</a>.</li>
-      <li>The game offers <strong>optional rewarded video ads</strong>: you can choose to watch one to get an extra hint. For this it uses the <strong>Google Mobile Ads SDK</strong> and <strong>Google’s User Messaging Platform</strong> for consent. These Google services collect some information from your device, as described in <a href="#google">section 4</a>.</li>
-      <li><strong>We do not sell your personal information for money</strong>, and we do not receive personal information about you from Google’s advertising services. Some US state laws treat personalised advertising as a “sale” or “sharing” of data; see <a href="#rights">section 8</a> for how to opt out.</li>
+      <li>DashTrace has no accounts, no sign-in and no social features.</li>
+      <li>Your progress and settings are stored on your device. The game does not send them to us.</li>
+      <li>The game needs an internet connection. Its levels are downloaded from Google Firebase Hosting, which receives your IP address. See <a href="#levels">section 3</a>.</li>
+      <li>You can choose to watch a rewarded video ad for an extra hint. Google’s ad and consent software in the game collects some information from your device, <strong>even if you never watch an ad</strong>. See <a href="#google">section 4</a>.</li>
+      <li>Depending on where you live, you can choose how your data is used for ads. See <a href="#choices">section 5</a>.</li>
     </ul>
   </section>
 
   <section>
     <h2 id="on-device"><span class="num">2.</span>Information stored by the game on your device (not collected by us)</h2>
-    <p>DashTrace keeps its data in the app’s private storage on your device: a save file and a record of your privacy-policy acceptance. Together they contain:</p>
+    <p>DashTrace keeps this data in the app’s private storage on your device:</p>
     <table>
       <thead><tr><th scope="col">Data</th><th scope="col">Purpose</th></tr></thead>
       <tbody>
-        <tr><td data-label="Data">Levels completed, best times, the level you are playing and your current path</td><td data-label="Purpose">Lets you continue where you left off</td></tr>
-        <tr><td data-label="Data">Per-level hint use (which level’s free hint you have used, how many hints you used)</td><td data-label="Purpose">Applies the “one free hint per level” rule</td></tr>
-        <tr><td data-label="Data">A short history of recent results: time, hints, restarts, puzzle difficulty</td><td data-label="Purpose">Chooses puzzle difficulty that suits you (adaptive difficulty, calculated on your device)</td></tr>
-        <tr><td data-label="Data">A pending-reward marker</td><td data-label="Purpose">Makes sure a hint you earned by watching an ad is not lost if the app closes</td></tr>
-        <tr><td data-label="Data">Settings: sound, music, vibration</td><td data-label="Purpose">Remembers your preferences</td></tr>
-        <tr><td data-label="Data">Downloaded level packs (the puzzles themselves; nothing about you)</td><td data-label="Purpose">Faster loading. The game still checks the connection before you can play</td></tr>
-        <tr><td data-label="Data">Your acceptance of this privacy policy: the policy version, the date and time you accepted it, and the policy’s web address</td><td data-label="Purpose">Records that you accepted this policy, so you are asked again only if it changes. It is kept apart from your progress, so Reset progress does not remove it</td></tr>
+        <tr><td data-label="Data">Levels completed, best times, and the level and path you are playing</td><td data-label="Purpose">Lets you continue where you left off</td></tr>
+        <tr><td data-label="Data">Hints used, and any hint you earned but have not received yet</td><td data-label="Purpose">Gives you one free hint per level and the hints you earn from ads</td></tr>
+        <tr><td data-label="Data">Recent results: time, hints, restarts and puzzle difficulty</td><td data-label="Purpose">Chooses puzzles that suit you. This is worked out on your device</td></tr>
+        <tr><td data-label="Data">Settings: sound, music and vibration</td><td data-label="Purpose">Remembers your preferences</td></tr>
+        <tr><td data-label="Data">Your acceptance of this policy: which version, and when</td><td data-label="Purpose">Avoids asking you again unless the policy changes</td></tr>
+        <tr><td data-label="Data">Downloaded levels (nothing about you)</td><td data-label="Purpose">Faster loading</td></tr>
       </tbody>
     </table>
-    <p>This data <strong>never leaves your device</strong>: the game has no accounts or cloud saves, it never sends your progress, settings or hint use anywhere, and the app is excluded from Android device backups. It is deleted when you uninstall the game. You can also reset it in the game: <strong>Settings → Reset progress</strong>.</p>
+    <p>The game does not send your progress, settings or hint use to us or to anyone else, and there is no cloud save. The app is excluded from Android’s cloud backup. If you move to a new phone, Android’s own phone-to-phone transfer may copy the data on some devices.</p>
   </section>
 
   <section>
     <h2 id="levels"><span class="num">3.</span>Level downloads (Google Firebase Hosting)</h2>
-    <p>DashTrace is an online game: its levels are not stored in the app but downloaded from our level service, which runs on <strong>Firebase Hosting</strong>, a service of Google. The game needs an internet connection to start and while you play.</p>
+    <p>The levels are downloaded from <strong>Firebase Hosting</strong>, a Google service that stores the level files for us.</p>
     <ul>
-      <li><strong>What the game requests:</strong> a list of the available levels and the puzzle files themselves. While you play, it also fetches a tiny file every few seconds to confirm the connection, and pauses the puzzle if that fails.</li>
-      <li><strong>What these requests send:</strong> nothing about you or your progress, no advertising ID and no account. Like any download from the internet, each request reaches Google’s servers with your device’s <strong>IP address</strong> and standard technical details of the request.</li>
-      <li><strong>How Google uses it:</strong> according to Google, Firebase Hosting uses the IP addresses of incoming requests to detect abuse and to give us aggregated statistics on usage, and keeps IP data for a few months. Google processes this data for us under the <a href="https://firebase.google.com/terms/data-processing-terms">Firebase Data Processing and Security Terms</a>; see also <a href="https://firebase.google.com/support/privacy">Privacy and Security in Firebase</a>.</li>
-      <li><strong>What we see:</strong> only aggregated figures in the Firebase console, such as the number of downloads and the data transferred. We do not receive or keep logs of individual IP addresses.</li>
+      <li><strong>When:</strong> the game contacts Firebase when it starts, when you return to it and when your connection comes back. The first contact happens as soon as the app opens, before you are asked to accept this policy.</li>
+      <li><strong>What is sent:</strong> your IP address and standard technical details of the request, as with any internet download. The game does not add your progress, your advertising ID or any other information about you.</li>
+      <li><strong>How Google uses it:</strong> <a href="https://firebase.google.com/support/privacy">Google states</a> that Firebase Hosting uses IP addresses to detect abuse and to give us usage statistics, and keeps them for a few months. Google handles this data for us under its <a href="https://firebase.google.com/terms/data-processing-terms">data processing terms</a>.</li>
     </ul>
   </section>
 
   <section>
     <h2 id="google"><span class="num">4.</span>Information collected by Google’s advertising and consent services</h2>
-    <p>The game shows only one kind of ad, a <strong>rewarded video</strong> that plays only when you tap <strong>Watch Ad</strong> to get a hint. To load ads, measure them, prevent fraud and handle your privacy choices, the game includes the <strong>Google Mobile Ads SDK</strong> and <strong>Google’s User Messaging Platform (UMP) SDK</strong>. These SDKs are provided by Google, and Google processes the data they collect under its own policies.</p>
-    <p class="callout">Once you have accepted this privacy policy in the game, the UMP SDK checks with Google, each time the game starts, whether consent is needed where you are. Once ads are allowed, the Mobile Ads SDK starts and <strong>loads an ad in the background</strong>, so that one is ready if you ask for it. So some of the information below may be collected while the game is running, <strong>even if you never watch an ad</strong>.</p>
-    <p>Depending on your consent choices and where you live, these SDKs may collect:</p>
+    <p>The game shows only one kind of ad, a <strong>rewarded video</strong> that gives you an extra hint. It plays only when you tap <strong>Watch Ad</strong>. The first hint on each level is free.</p>
+    <p class="callout"><strong>When Google’s software runs.</strong> Once you have accepted this policy, Google’s User Messaging Platform checks, each time the game starts, which privacy rules apply to you. As soon as those rules and your choices allow it, the Google Mobile Ads SDK starts and <strong>loads an ad in the background</strong>, so that one is ready. So the information below may be collected <strong>even if you never watch an ad</strong>. Where no consent message is required, this happens without a separate question.</p>
+    <p><strong>Google Mobile Ads SDK (ads).</strong> <a href="https://developers.google.com/admob/android/next-gen/privacy/play-data-disclosure">Google states</a> that this SDK automatically collects and shares the following data for <strong>advertising, analytics and fraud prevention</strong>:</p>
     <table>
-      <thead><tr><th scope="col">Data type</th><th scope="col">Examples</th><th scope="col">Purposes (according to Google)</th></tr></thead>
+      <thead><tr><th scope="col">Data type</th><th scope="col">Details</th></tr></thead>
       <tbody>
-        <tr><td data-label="Data type"><strong>Device or other identifiers</strong></td><td data-label="Examples">Android advertising ID; app set ID</td><td data-label="Purposes">Advertising, including personalised ads if you consent; frequency capping; measurement; fraud prevention</td></tr>
-        <tr><td data-label="Data type"><strong>IP address and approximate location</strong></td><td data-label="Examples">Your IP address, from which an approximate location is estimated (not GPS)</td><td data-label="Purposes">Serving ads relevant to your region, legal compliance, fraud prevention</td></tr>
-        <tr><td data-label="Data type"><strong>App interactions</strong></td><td data-label="Examples">Ad views, taps on ads, app launches and session information related to ads</td><td data-label="Purposes">Advertising, measurement, analytics, fraud prevention</td></tr>
-        <tr><td data-label="Data type"><strong>Diagnostics</strong></td><td data-label="Examples">SDK crash logs and performance information</td><td data-label="Purposes">Keeping the ads service working; analytics</td></tr>
-        <tr><td data-label="Data type"><strong>Device and network information</strong></td><td data-label="Examples">Device model, operating system version, language, network type</td><td data-label="Purposes">Delivering ads that work on your device, fraud prevention</td></tr>
+        <tr><td data-label="Data type"><strong>IP address and approximate location</strong></td><td data-label="Details">Your general area can be estimated from your IP address. The game does not ask for location permission</td></tr>
+        <tr><td data-label="Data type"><strong>Device and account identifiers</strong></td><td data-label="Details">Android advertising ID, app set ID and, where applicable, other identifiers related to accounts signed in on the device</td></tr>
+        <tr><td data-label="Data type"><strong>App interactions</strong></td><td data-label="Details">For example app launches, taps and video views</td></tr>
+        <tr><td data-label="Data type"><strong>Diagnostics</strong></td><td data-label="Details">Performance of the game and the SDK, such as crash logs, app launch time, hang rate and energy use</td></tr>
       </tbody>
     </table>
     <ul>
-      <li><strong>Ad personalisation:</strong> you can reset or delete your advertising ID, or opt out of ads personalisation, in Android settings (Settings → Privacy → Ads, or Settings → Google → Ads, depending on your device).</li>
-      <li><strong>Consent:</strong> where the law requires it, for example in the European Economic Area, the UK and Switzerland, the game shows Google’s consent form before any ad is requested. Your choices decide whether ads can be personalised. You can change them later with <strong>Privacy options</strong> in the game’s Settings or Pause menu, which appears where applicable. Accepting this privacy policy in the game is separate from this consent: it does not by itself allow personalised ads.</li>
-      <li><strong>Further information:</strong> see Google’s <a href="https://policies.google.com/technologies/partner-sites">How Google uses information from sites or apps that use our services</a> and <a href="https://policies.google.com/privacy">Google Privacy Policy</a>.</li>
+      <li><strong>Technologies used:</strong> Google and other companies involved in showing and measuring ads may use advertising identifiers, IP addresses, web beacons, and cookies or similar storage on your device. As a result of ads being shown in the game, these companies may store and read such information on your device.</li>
+      <li><strong>Records of ads:</strong> <a href="https://policies.google.com/technologies/ads">Google says</a> its records of the ads it serves typically include the IP address, device or browser type, language, and the date and time of the request.</li>
     </ul>
-    <p>We, the developer, see only <strong>aggregated, non-personal reports</strong> from AdMob, such as the number of ads shown and earnings. We cannot identify you from them.</p>
+    <p><strong>User Messaging Platform (privacy choices).</strong> This software does not show ads. It contacts Google to find out which rules and message apply to you, which reveals your IP address and may include technical details such as your device model, Android version and language. It stores your choices on your device, where the ads SDK and advertising companies can read them.</p>
+    <p>We use no other ad network, and the game contains no analytics or crash-reporting service of our own.</p>
+    <p>More from Google: <a href="https://policies.google.com/technologies/partner-sites">How Google uses information from sites or apps that use our services</a> and the <a href="https://policies.google.com/privacy">Google Privacy Policy</a>.</p>
   </section>
 
   <section>
-    <h2 id="not"><span class="num">5.</span>What we do not do</h2>
+    <h2 id="choices"><span class="num">5.</span>Consent and your privacy choices</h2>
+    <p>Accepting this policy in the game is <strong>not</strong> consent to personalised ads. That is a separate choice.</p>
     <ul>
-      <li>We do not collect your name, email address, phone number, contacts, photos, files, microphone, camera or precise (GPS) location.</li>
-      <li>The game itself contains no analytics or crash-reporting service. The only crash information collected is what the Google Mobile Ads SDK gathers about its own operation (<a href="#google">section 4</a>).</li>
-      <li>We do not sell personal information for money. We do not share it with anyone other than Google’s advertising services described above and, if you consent, the ad partners listed in Google’s consent form.</li>
-      <li>Watching ads is always optional. The game is fully playable without ads, and the free hint per level does not require an ad.</li>
+      <li><strong>European Economic Area, United Kingdom and Switzerland:</strong> Google’s consent message asks for your choice before the first ad is requested. It lists the companies that may use your data and their purposes.</li>
+      <li><strong>If you refuse:</strong> you can still play every level, and you may still be offered ads. If you do not allow information to be stored on or read from your device, Google may serve <strong>limited ads</strong>: these are not personalised, but data such as your IP address is still used to deliver them. If you allow that but refuse personalisation, Google may serve <strong>non-personalised ads</strong>: these are not based on your past behaviour, but can use your general area, and use identifiers to limit how often you see an ad, to report on ads and to prevent fraud.</li>
+      <li><strong>US states with privacy laws:</strong> you may have the right to opt out of the “sale” or “sharing” of your data and of targeted advertising. Use the controls below, or write to us if you need help.</li>
     </ul>
+    <table>
+      <thead><tr><th scope="col">Control</th><th scope="col">What it does</th><th scope="col">What it does not do</th></tr></thead>
+      <tbody>
+        <tr><td data-label="Control"><strong>Privacy options in the game</strong><br>In Settings and in the Pause menu. The button appears only where Google tells the game that it is required</td><td data-label="What it does">Changes your ad choices for DashTrace. The new choice applies to ads requested from then on</td><td data-label="What it does not do">May not change an ad that is already loaded. Does not change your Google Account, your advertising ID or other apps</td></tr>
+        <tr><td data-label="Control"><strong>My Ad Center</strong><br><a href="https://myadcenter.google.com">myadcenter.google.com</a></td><td data-label="What it does">Controls whether and how Google personalises ads for your Google Account</td><td data-label="What it does not do">Does not withdraw your consent in the game</td></tr>
+        <tr><td data-label="Control"><strong>Android advertising ID</strong><br>Android settings → Privacy → Ads. Names can differ by device</td><td data-label="What it does">Lets you reset the ID, or delete it without a replacement. <a href="https://policies.google.com/technologies/ads">Google explains how</a></td><td data-label="What it does not do">Does not stop ads. They can still be based on other information</td></tr>
+      </tbody>
+    </table>
+    <p>None of these controls stops all collection of data for advertising. Some data, such as your IP address, is still used to deliver and measure ads and to prevent fraud.</p>
   </section>
 
   <section>
-    <h2 id="legal"><span class="num">6.</span>Legal bases (EEA, UK and Switzerland)</h2>
+    <h2 id="receive"><span class="num">6.</span>What we receive</h2>
     <ul>
-      <li><strong>Local game data</strong> (<a href="#on-device">section 2</a>) is processed on your device to provide the game you asked for.</li>
-      <li><strong>Level downloads</strong> (<a href="#levels">section 3</a>): processing your IP address to deliver the levels is necessary to provide the game you asked for; its use to detect abuse is based on our legitimate interest in keeping the service secure.</li>
-      <li><strong>Advertising data</strong> (<a href="#google">section 4</a>) is processed by Google, and in some cases jointly by us and Google, on the basis of <strong>your consent</strong> collected through Google’s consent form. Where you do not consent to personalised ads, non-personalised or limited ads may be shown on the basis of legitimate interests, as Google describes, for purposes such as fraud prevention.</li>
+      <li><strong>AdMob and Firebase reports:</strong> totals such as the number of ads shown, our earnings, and the number and size of level downloads.</li>
+      <li><strong>Google Play Console reports:</strong> figures such as installs, and crash and performance statistics from users who chose to share diagnostics with Google. If you post a review on Google Play, we can read it and see the name shown with it.</li>
+      <li><strong>Support emails:</strong> if you write to us, we receive your email address and what you write. We use them only to answer you and to deal with your request.</li>
     </ul>
+    <p>We do not use the reports to identify you, and we cannot see your progress in the game.</p>
   </section>
 
   <section>
-    <h2 id="sharing"><span class="num">7.</span>Sharing and retention</h2>
+    <h2 id="sharing"><span class="num">7.</span>Who receives data</h2>
     <ul>
-      <li><strong>Sharing:</strong> data collected by the ads SDK is sent to Google and, if you consent, to the advertising partners listed in the consent form. Level downloads are handled by Google as our hosting provider (<a href="#levels">section 3</a>). We do not share any other data.</li>
-      <li><strong>Retention on your device:</strong> your progress until you reset it or uninstall the game; your privacy-policy acceptance and downloaded level packs until you uninstall the game.</li>
-      <li><strong>Retention by Google:</strong> under Google’s own <a href="https://policies.google.com/technologies/retention">retention policies</a>.</li>
-      <li><strong>Security:</strong> the Google SDKs and the level downloads use encrypted connections (HTTPS/TLS). The game checks every downloaded level file against a checksum before using it.</li>
+      <li><strong>Google</strong> receives the data described in sections <a href="#levels">3</a> and <a href="#google">4</a>, for level downloads, ads and privacy choices.</li>
+      <li><strong>Google’s advertising partners</strong> may receive data as your choices and the rules in your region allow. Where Google’s consent message is shown, it lists them.</li>
+      <li><strong>Google, as our email provider:</strong> support emails are stored in Gmail. We do not share them with anyone else unless the law requires it.</li>
+      <li><strong>GitHub, if you visit this page:</strong> this policy is hosted on GitHub Pages. <a href="https://docs.github.com/en/pages/getting-started-with-github-pages/what-is-github-pages">GitHub logs and stores visitors’ IP addresses</a> for security purposes. We do not see those logs, and the page itself contains no ads, analytics or scripts.</li>
     </ul>
+    <p>We do not sell your personal information for money. We do earn money from ads, and some US state laws call sharing data for targeted advertising a “sale” or “sharing”. <a href="#choices">Section 5</a> lists your choices.</p>
   </section>
 
   <section>
-    <h2 id="rights"><span class="num">8.</span>Your rights and choices</h2>
+    <h2 id="legal"><span class="num">8.</span>Legal bases and international transfers (EEA, UK and Switzerland)</h2>
     <ul>
-      <li><strong>Consent and personalisation:</strong> change them through <strong>Privacy options</strong> in the game, where shown, or your device’s ad settings.</li>
-      <li><strong>Advertising ID:</strong> reset or delete it in Android settings.</li>
-      <li><strong>Local data:</strong> delete it with Reset progress, or by uninstalling the game.</li>
-      <li><strong>Requests about data held by Google:</strong> use Google’s tools at <a href="https://myaccount.google.com">myaccount.google.com</a>.</li>
-      <li><strong>Requests to us:</strong> you may contact us at <a href="mailto:darshan.develops@gmail.com">darshan.develops@gmail.com</a>. Because we hold no personal data about you, we may be unable to identify you, but we will help direct your request.</li>
-      <li><strong>US state privacy laws (“sale” or “sharing”):</strong> to opt out of personalised advertising, turn off ads personalisation or delete your advertising ID in Android settings, and use <strong>Privacy options</strong> in the game where it is shown.</li>
-      <li><strong>Regional rights:</strong> depending on where you live (for example the GDPR, the UK GDPR or US state privacy laws such as California’s), you may have rights to access, delete or correct personal data, to object to or restrict processing, to opt out of “sale” or “sharing”, and to complain to your data-protection authority.</li>
+      <li><strong>Game data</strong> (<a href="#on-device">section 2</a>) is used only on your device, to provide the game.</li>
+      <li><strong>Level downloads</strong> (<a href="#levels">section 3</a>): your IP address is needed to deliver the levels you asked for. Its use to detect abuse is based on our legitimate interest in keeping the service secure.</li>
+      <li><strong>Ads:</strong> we ask for your consent, through Google’s message, to storing and reading information on your device and to personalised ads. You can withdraw it at any time with <strong>Privacy options</strong> in the game; this does not affect what happened before. For some other purposes, such as selecting basic ads and measuring them, <a href="https://support.google.com/admob/answer/9760862">Google states</a> that it relies on legitimate interests unless the message asks for consent for these too.</li>
+      <li><strong>Support emails:</strong> we rely on our legitimate interest in answering people who write to us. You can object to this at any time.</li>
+      <li><strong>Who is responsible:</strong> <a href="https://support.google.com/admob/answer/7666366">Google states</a> that, for AdMob, it and the app developer each act as independent controllers of personal data. For level downloads, Google processes data on our behalf.</li>
+      <li><strong>Transfers:</strong> Google may process your data outside your country, including in the United States. It describes the safeguards it uses in its <a href="https://policies.google.com/privacy/frameworks">data transfer frameworks</a>. We are located in India, so support emails are read there, where data-protection law may differ from that of your country.</li>
     </ul>
   </section>
 
   <section>
-    <h2 id="children"><span class="num">9.</span>Children</h2>
-    <p>DashTrace is intended for a general audience aged 13 and over. It is not directed at children under 13 (or the minimum age that applies in your country). We do not knowingly collect personal information from children. If you believe a child has provided personal information through the app, contact us and we will help remove it.</p>
+    <h2 id="retention"><span class="num">9.</span>Retention, deletion and security</h2>
+    <ul>
+      <li><strong>On your device:</strong> data stays until you uninstall the game or clear its storage in Android settings, which deletes all of it. <strong>Reset progress</strong>, in Settings on the main menu, erases your progress, hint use and game settings, but keeps your acceptance of this policy, your ad privacy choices and the downloaded levels. We cannot restore deleted data.</li>
+      <li><strong>At Google:</strong> IP addresses from level downloads are kept for a few months, as described in <a href="#levels">section 3</a>. Advertising data is kept for different periods under <a href="https://policies.google.com/technologies/retention">Google’s own retention policies</a>.</li>
+      <li><strong>Support emails:</strong> we keep them for as long as we need them to answer you and to deal with follow-up questions. You can ask us at any time to delete our correspondence, and we will, unless the law requires us to keep it.</li>
+      <li><strong>Security:</strong> game data is kept in the app’s private storage, which Android protects from other apps. Level downloads are encrypted in transit (HTTPS), and Google states that the data its ads SDK collects is too.</li>
+    </ul>
   </section>
 
   <section>
-    <h2 id="changes"><span class="num">10.</span>Changes</h2>
-    <p>If we change this policy, we will update the effective date above and publish the new version at this address. Significant changes, for example adding new data collection, will be reflected in the Google Play Data safety section before they take effect.</p>
+    <h2 id="rights"><span class="num">10.</span>Your rights</h2>
+    <p>Depending on where you live, for example under the GDPR, the UK GDPR, Swiss law or US state privacy laws, you may have the rights below. Using them does not change how the game works for you.</p>
+    <table>
+      <thead><tr><th scope="col">Your right</th><th scope="col">How to use it</th></tr></thead>
+      <tbody>
+        <tr><td data-label="Your right">Access, correct, delete or receive a copy of your data</td><td data-label="How to use it">Game data is only on your device; <a href="#retention">section 9</a> explains how to delete it. For support emails, write to us. For data held by Google, use your <a href="https://myaccount.google.com">Google Account</a> or the contact options in the <a href="https://policies.google.com/privacy">Google Privacy Policy</a></td></tr>
+        <tr><td data-label="Your right">Withdraw consent, or opt out of targeted advertising and of the “sale” or “sharing” of data</td><td data-label="How to use it">Use the controls in <a href="#choices">section 5</a></td></tr>
+        <tr><td data-label="Your right">Object to the use of your data, or ask to restrict it</td><td data-label="How to use it">For level downloads and support emails, write to us. For Google’s use of advertising data, contact Google</td></tr>
+        <tr><td data-label="Your right">Complain to a data-protection authority</td><td data-label="How to use it">Authorities in the <a href="https://www.edpb.europa.eu/about-edpb/about-edpb/members_en">EEA</a>, the <a href="https://ico.org.uk/">ICO</a> in the United Kingdom or the <a href="https://www.edoeb.admin.ch/en">FDPIC</a> in Switzerland. Elsewhere, the authority responsible where you live</td></tr>
+      </tbody>
+    </table>
+    <p>Write to <a href="mailto:darshan.develops@gmail.com">darshan.develops@gmail.com</a> for any request. We do not hold your game data, advertising ID or ad history, so we cannot look them up, but we will help you find the right place.</p>
   </section>
 
   <section>
-    <h2 id="contact"><span class="num">11.</span>Contact</h2>
+    <h2 id="children"><span class="num">11.</span>Children and age</h2>
+    <p>DashTrace is intended for players aged <strong>13 and over</strong>. It is not directed at children under 13, and we do not knowingly collect personal information from them.</p>
+    <p><strong>Players aged 13 to 17:</strong> the game does not ask your age, so it does not tell Google’s ads software that a player may be under 18. Teenagers may therefore receive personalised ads where the rules and choices in <a href="#choices">section 5</a> allow it.</p>
+    <p><strong>Parents and guardians:</strong> in some countries, a parent or guardian must agree before a young person’s data is used in this way. The game cannot check that agreement. If you are under that age in your country, please ask a parent or guardian before you agree to personalised ads. You can refuse and still play every level.</p>
+    <p>If a child under 13 has given us personal information, for example in an email, please contact us and we will delete what we hold. For advertising data held by Google, we will help you find the right place to ask.</p>
+  </section>
+
+  <section>
+    <h2 id="changes"><span class="num">12.</span>Changes</h2>
+    <p>If we change this policy, we will publish the new version at this address and update the effective date above.</p>
+  </section>
+
+  <section>
+    <h2 id="contact"><span class="num">13.</span>Contact</h2>
     <p>Darshan Raval<br>
-    <a href="mailto:darshan.develops@gmail.com">darshan.develops@gmail.com</a><br>
-    Plot number 5, Sai Darshan Society, Maghiya, Dholka, Dist. Ahmedabad, Gujarat 382225, India</p>
+    <a href="mailto:darshan.develops@gmail.com">darshan.develops@gmail.com</a></p>
   </section>
 
   <footer>
-    <p>DashTrace — Privacy Policy · Effective 19 December 2026</p>
+    <p>DashTrace — Privacy Policy · Effective 26 December 2026</p>
   </footer>
 </main>
 </body>
